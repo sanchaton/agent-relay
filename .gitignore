@@ -1,0 +1,6 @@
+token.txt
+config.json
+bot.log
+bot.pid
+last-channel.txt
+*.bak

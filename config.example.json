@@ -1,0 +1,9 @@
+{
+  "owner": "YOUR_DISCORD_USER_ID",
+  "maintainers": [],
+  "channels": [],
+  "cli": "opencode",
+  "session": "ses_YOUR_OPENCODE_SESSION_ID",
+  "status": "Working on my project",
+  "maintainerAllowed": "questions about the project and changes to its repository (branches, commits, PRs, reviews)"
+}
